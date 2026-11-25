@@ -1,0 +1,32 @@
+{
+  "all contry": [
+    {
+      "id": "Armenian8",
+      "title": "Armenian 8",
+      "logo": "https://i.postimg.cc/K8073rK1/sports-logo.png",
+      "playlistUrl": "https://iptv-org.github.io/iptv/languages/hye.m3u",
+      "enabled": true
+    },
+    {
+      "id": "Arabic271",
+      "title": "Arabic 271",
+      "logo": "https://i.postimg.cc/BvwCkcsy/movies-logo.png",
+      "playlistUrl": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+      "enabled": true
+    },
+    {
+      "id": "Amharic1",
+      "title": "Amharic 1",
+      "logo": "https://i.postimg.cc/k40vXJ2c/news-logo.png",
+      "playlistUrl": "https://iptv-org.github.io/iptv/languages/amh.m3u",
+      "enabled": true
+    },
+    {
+      "id": "Albanian22",
+      "title": "Albanian 22",
+      "logo": "https://i.postimg.cc/C1B4gBxV/music-logo.png",
+      "playlistUrl": "https://iptv-org.github.io/iptv/languages/sqi.m3u",
+      "enabled": true
+    }
+  ]
+}
