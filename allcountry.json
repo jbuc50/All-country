@@ -3,7 +3,7 @@
     {
       "id": "Armenian8",
       "title": "Armenian 8",
-      "logo": "https://i.postimg.cc/K8073rK1/sports-logo.png",
+      "logo": "https://i.postimg.cc/4NBkk4fT/20250529-102724.png",
       "playlistUrl": "https://iptv-org.github.io/iptv/languages/hye.m3u",
       "enabled": true
     },
@@ -39,7 +39,7 @@
     {
       "id": "test_channel2",
       "title": "Test Channel2",
-      "logo": "",
+      "logo": "https://i.postimg.cc/4NBkk4fT/20250529-102724.png",
       "type": "channel",
       "url": "http://103.114.11.37:8081/Colors-bangla-cinema/tracks-v1a1/mono.m3u8?token=scn",
       "enabled": true
