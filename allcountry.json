@@ -27,6 +27,22 @@
       "logo": "https://i.postimg.cc/C1B4gBxV/music-logo.png",
       "playlistUrl": "https://iptv-org.github.io/iptv/languages/sqi.m3u",
       "enabled": true
+    },
+    {
+      "id": "test_channel1",
+      "title": "Test Channel1",
+      "logo": "",
+      "type": "channel",
+      "url": "http://103.114.11.37:8081/Colors-bangla/index.m3u8?token=scn",
+      "enabled": true
+    },
+    {
+      "id": "test_channel2",
+      "title": "Test Channel2",
+      "logo": "",
+      "type": "channel",
+      "url": "http://103.114.11.37:8081/Colors-bangla-cinema/tracks-v1a1/mono.m3u8?token=scn",
+      "enabled": true
     }
   ]
 }
