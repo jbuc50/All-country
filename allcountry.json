@@ -37,6 +37,16 @@
       "enabled": true
     },
     {
+      "id": "test_channel5",
+      "title": "Test Channel5",
+      "logo": "",
+      "type": "channel",
+      "drmType": "clearkey",
+      "drmLicenseKey": "01f7b9f7bf7e425f86d6dfd478390e3f:5fde68100a7856d055038236ffc7c84a",
+      "url": "https://livestream7.sunnxt.com/bf76ee92dd01473bb2eb57d137294484/SunBanglaB_IN_index.mpd",
+      "enabled": true
+    },
+    {
       "id": "test_channel2",
       "title": "Test Channel2",
       "logo": "",
@@ -46,6 +56,3 @@
     }
   ]
 }
-
-
-ei rkm thakte pare
